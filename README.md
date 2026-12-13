@@ -38,19 +38,6 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 ---
 
-## 🚀 Featured Work
-
-<div align="center">
-
-| Project / Initiative | Description | Links |
-| :--- | :--- | :--- |
-| **Apex Stack Development (ASD)** | Software development studio founded to deliver modern, scalable web & full-stack solutions. | [GitHub](https://github.com/MohamedAbdelmegeed?tab=repositories) |
-| **Personal Portfolio** | Interactive portfolio showcasing my full-stack projects, skills, and experience. | [Live Site](https://mabdelmegeeeport.vercel.app) |
-
-</div>
-
----
-
 ## 🛠️ Top Technical Skills & Tools
 
 <div align="center">
