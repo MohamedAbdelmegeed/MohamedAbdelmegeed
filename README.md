@@ -1,5 +1,5 @@
 # 💫 About Me:
-Microsoft Data Engineering Trainee @ DEPI | Front-End Developer |<br>Founder & CEO at Apex Stack Development (ASD)<br>Currently studying computer science at Helwan national university 
+Full Stack dev Intern @ Future_code | JUNIOR SOFTWARE ENGINEER  |<br>Founder & CEO at Apex Stack Development (ASD)<br>Currently studying computer science at Helwan national university 
 
 
 ## 🌐 Socials:
