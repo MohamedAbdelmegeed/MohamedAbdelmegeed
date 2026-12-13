@@ -10,8 +10,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohamedAbdelmegeed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:M.Abdelmegeed291@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1ADJco7Xu5/)
-[![Resume](https://img.shields.io/badge/CV-View_Resume-EAB308?style=for-the-badge&logo=googledrive&logoColor=white)](#)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![Resume](https://img.shields.io/badge/CV-View_Resume-EAB308?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/18hTJ7NEL4oszqWYUSV9uTI4WDpZF0FcY/view?usp=drive_link)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://mabdelmegeeeport.vercel.app)
 
 </div>
 
