@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Mohamed Abdelmegeed 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Mohamed%20Abdelmegeed&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Founder%20%40%20ASD&descAlignY=58&descSize=18" alt="Header Banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+Intern+%40+Future_code;Junior+Software+Engineer;Founder+%26+CEO+%40+Apex+Stack+Development+(ASD);CS+Student+%40+Helwan+National+University)](https://git.io/typing-svg)
 
@@ -99,5 +99,9 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 <br/><br/>
 
 [![Profile Views](https://visitcount.itsvg.in/api?id=MohamedAbdelmegeed&icon=5&color=38BDF8)](https://visitcount.itsvg.in)
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer Wave" />
 
 </div>
