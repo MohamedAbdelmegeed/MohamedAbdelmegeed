@@ -89,14 +89,6 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <img src="https://github-contributor-stats.vercel.app/api?username=MohamedAbdelmegeed&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MohamedAbdelmegeed&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedAbdelmegeed&theme=tokyo-night&hide_border=true" alt="Mohamed's GitHub Activity Graph" />
-
 </div>
 
 ---
