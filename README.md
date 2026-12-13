@@ -31,6 +31,24 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <br clear="right"/>
 
+### 🔥 Currently Focused On
+- 🔭 Building full-stack web solutions & leading projects at **Apex Stack Development (ASD)**
+- 🌱 Deepening expertise in **Next.js, React, System Design, and Scalable Backend Architectures**
+- ⚡ Exploring **modern UI/UX patterns** and **database optimization with SQL Server**
+
+---
+
+## 🚀 Featured Work
+
+<div align="center">
+
+| Project / Initiative | Description | Links |
+| :--- | :--- | :--- |
+| **Apex Stack Development (ASD)** | Software development studio founded to deliver modern, scalable web & full-stack solutions. | [GitHub](https://github.com/MohamedAbdelmegeed?tab=repositories) |
+| **Personal Portfolio** | Interactive portfolio showcasing my full-stack projects, skills, and experience. | [Live Site](https://mabdelmegeeeport.vercel.app) |
+
+</div>
+
 ---
 
 ## 🛠️ Top Technical Skills & Tools
@@ -70,6 +88,24 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 <br/>
 
 <img src="https://github-contributor-stats.vercel.app/api?username=MohamedAbdelmegeed&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=MohamedAbdelmegeed&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedAbdelmegeed&theme=tokyo-night&hide_border=true" alt="Mohamed's GitHub Activity Graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/MohamedAbdelmegeed/MohamedAbdelmegeed/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
