@@ -80,16 +80,6 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/MohamedAbdelmegeed/MohamedAbdelmegeed/output/github-contribution-grid-snake.svg)
-
-</div>
-
----
-
 ## ✍️ Random Dev Quote
 
 <div align="center">
