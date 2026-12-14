@@ -84,7 +84,7 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/MohamedAbdelmegeed/MohamedAbdelmegeed/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/MohamedAbdelmegeed/MohamedAbdelmegeed/output/github-contribution-grid-snake.svg)
 
 </div>
 
