@@ -1,79 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" fill="none">
   <defs>
-    <linearGradient id="bg-light" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="55%" stop-color="#F1F5F9"/>
-      <stop offset="100%" stop-color="#EFF6FF"/>
+    <linearGradient id="rule-light" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369A1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0369A1" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glow1-light" cx="15%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+    <radialGradient id="ambient-light" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2-light" cx="88%" cy="78%" r="45%">
-      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="nameGrad-light" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="65%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#0284C7"/>
-    </linearGradient>
-    <linearGradient id="bar-light" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="50%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
-    </linearGradient>
-    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="0.7" stroke-opacity="0.65"/>
-    </pattern>
-    <clipPath id="clip-light">
-      <rect width="880" height="240" rx="18"/>
-    </clipPath>
     <style>
-      .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: 58px 46px; }
-      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .dot { animation: breathe 2.8s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     </style>
   </defs>
 
-  <g clip-path="url(#clip-light)">
-    <rect width="880" height="240" fill="url(#bg-light)"/>
-    <rect width="880" height="240" fill="url(#grid-light)"/>
-    <rect width="880" height="240" fill="url(#glow1-light)"/>
-    <rect width="880" height="240" fill="url(#glow2-light)"/>
-    <rect x="0" y="0" width="880" height="4" fill="url(#bar-light)"/>
+  <rect width="840" height="216" fill="url(#ambient-light)"/>
+  <rect x="0" y="0" width="840" height="1" fill="url(#rule-light)"/>
 
-    <!-- Decorative blueprint rings on right -->
-    <g opacity="0.22" transform="translate(755, 120)">
-      <circle r="118" stroke="#0284C7" stroke-width="1" stroke-dasharray="6 8"/>
-      <circle r="86" stroke="#2563EB" stroke-width="1.2"/>
-      <circle r="54" stroke="#4F46E5" stroke-width="1" stroke-dasharray="3 6"/>
-      <line x1="-130" y1="0" x2="130" y2="0" stroke="#0284C7" stroke-width="0.6"/>
-      <line x1="0" y1="-130" x2="0" y2="130" stroke="#0284C7" stroke-width="0.6"/>
-    </g>
-    <text x="755" y="126" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#0284C7" opacity="0.75">&lt;/&gt;</text>
+  <!-- Eyebrow -->
+  <text x="420" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="500" letter-spacing="2.8" fill="#71717A">JUNIOR SOFTWARE ENGINEER  ·  CAIRO, EGYPT</text>
 
-    <!-- Status pill -->
-    <rect x="44" y="34" width="214" height="26" rx="13" fill="#D1FAE5" stroke="#059669" stroke-width="1" stroke-opacity="0.45"/>
-    <circle cx="58" cy="47" r="4.5" fill="#059669" class="pulse"/>
-    <text x="70" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#059669">Open to roles &amp; collaborations</text>
+  <!-- Wordmark -->
+  <text x="420" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#09090B">Mohamed Abdelmegeed</text>
 
-    <!-- Name -->
-    <text x="44" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad-light)">Mohamed Abdelmegeed</text>
+  <!-- Subtitle -->
+  <text x="420" y="142" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#52525B">Full Stack Developer Intern at Future_code  ·  CS Student at Helwan National University</text>
 
-    <!-- Tagline -->
-    <text x="44" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569">Full Stack Developer  ·  Founder @ Apex Stack Development (ASD)</text>
-
-    <!-- Role Pills -->
-    <g transform="translate(44, 174)">
-      <rect x="0" y="0" width="206" height="32" rx="9" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="103" y="20" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#0284C7">Intern @ Future_code</text>
-
-      <rect x="218" y="0" width="164" height="32" rx="9" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="300" y="20" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#2563EB">CS @ HNU Egypt</text>
-
-      <rect x="394" y="0" width="184" height="32" rx="9" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="486" y="20" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#4F46E5">Software Engineer</text>
-    </g>
+  <!-- Quiet availability line -->
+  <g transform="translate(332, 168)">
+    <circle cx="0" cy="4" r="3.5" fill="#059669" class="dot"/>
+    <text x="12" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#71717A">Open to opportunities &amp; collaborations</text>
   </g>
-  <rect x="0.75" y="0.75" width="878.5" height="238.5" rx="17.25" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <line x1="60" y1="215" x2="780" y2="215" stroke="#E4E4E7" stroke-width="1"/>
 </svg>

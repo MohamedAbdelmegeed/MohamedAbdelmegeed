@@ -1,36 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="254" viewBox="0 0 880 254" fill="none">
-  <rect width="880" height="254" rx="18" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="26" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#64748B">WHAT I BUILD</text>
-  <line x1="142" y1="25" x2="854" y2="25" stroke="#1E293B" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" fill="none">
+  <text x="28" y="24" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.2" fill="#71717A">DISCIPLINES</text>
   
-  <g transform="translate(24, 48)">
-    <rect width="264" height="182" rx="14" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="2" fill="#38BDF8"/>
-    <text x="20" y="34" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" opacity="0.9">01 // DOMAIN</text>
-    <text x="20" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Full-Stack Web Apps</text>
-    <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Modern, responsive interfaces</text>
-    <text x="20" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">and end-to-end web products</text>
-    <text x="20" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">built for speed and clarity.</text>
-    <rect x="20" y="138" width="56.0" height="24" rx="6" fill="#0C223D" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="48.0" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">React</text><rect x="84.0" y="138" width="70.4" height="24" rx="6" fill="#0C223D" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="119.2" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">Next.js</text><rect x="162.4" y="138" width="92.0" height="24" rx="6" fill="#0C223D" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="208.4" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">TypeScript</text>
+  
+  <g transform="translate(28, 56)">
+    <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#7DD3FC">01</text>
+    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.3" fill="#F4F4F5">Frontend &amp; Web</text>
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Responsive, accessible interfaces</text>
+    <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">and fast full-stack web experiences</text>
+    <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">built with clarity and care.</text>
+    <text x="0" y="138" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="10.5" fill="#71717A">React  ·  Next.js  ·  TypeScript</text>
   </g>
-  <g transform="translate(308, 48)">
-    <rect width="264" height="182" rx="14" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="2" fill="#60A5FA"/>
-    <text x="20" y="34" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#60A5FA" opacity="0.9">02 // DOMAIN</text>
-    <text x="20" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Backend &amp; APIs</text>
-    <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Clean, maintainable server</text>
-    <text x="20" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">logic, RESTful workflows, and</text>
-    <text x="20" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">scalable system foundations.</text>
-    <rect x="20" y="138" width="41.6" height="24" rx="6" fill="#0C223D" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1"/><text x="40.8" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#60A5FA">PHP</text><rect x="69.6" y="138" width="70.4" height="24" rx="6" fill="#0C223D" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1"/><text x="104.8" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#60A5FA">Laravel</text><rect x="148.0" y="138" width="63.2" height="24" rx="6" fill="#0C223D" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1"/><text x="179.6" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#60A5FA">Python</text>
+  <line x1="280" y1="54" x2="280" y2="188" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(308, 56)">
+    <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#7DD3FC">02</text>
+    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.3" fill="#F4F4F5">Backend &amp; APIs</text>
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Structured server-side logic,</text>
+    <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">clean architecture, and reliable</text>
+    <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">application workflows.</text>
+    <text x="0" y="138" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="10.5" fill="#71717A">PHP  ·  Laravel  ·  Python  ·  Java</text>
   </g>
-  <g transform="translate(592, 48)">
-    <rect width="264" height="182" rx="14" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="2" fill="#818CF8"/>
-    <text x="20" y="34" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#818CF8" opacity="0.9">03 // DOMAIN</text>
-    <text x="20" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Data &amp; Core CS</text>
-    <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Relational database design,</text>
-    <text x="20" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">query optimization, and strong</text>
-    <text x="20" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">object-oriented fundamentals.</text>
-    <rect x="20" y="138" width="92.0" height="24" rx="6" fill="#0C223D" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/><text x="66.0" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#818CF8">SQL Server</text><rect x="120.0" y="138" width="48.8" height="24" rx="6" fill="#0C223D" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/><text x="144.4" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#818CF8">Java</text><rect x="176.8" y="138" width="41.6" height="24" rx="6" fill="#0C223D" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/><text x="197.6" y="154" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#818CF8">C++</text>
+  <line x1="560" y1="54" x2="560" y2="188" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(588, 56)">
+    <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#7DD3FC">03</text>
+    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.3" fill="#F4F4F5">Data &amp; Core CS</text>
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Relational schema design,</text>
+    <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">query performance, and strong</text>
+    <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">engineering fundamentals.</text>
+    <text x="0" y="138" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="10.5" fill="#71717A">SQL Server  ·  C  ·  C++</text>
   </g>
+  <line x1="28" y1="223" x2="812" y2="223" stroke="#27272A" stroke-width="1"/>
 </svg>
