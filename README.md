@@ -63,16 +63,16 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedAbdelmegeed&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mohamed's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAbdelmegeed&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedAbdelmegeed&theme=tokyonight" alt="Mohamed's GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohamedAbdelmegeed&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=MohamedAbdelmegeed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=MohamedAbdelmegeed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-contributor-stats.vercel.app/api?username=MohamedAbdelmegeed&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohamedAbdelmegeed&theme=tokyonight" alt="Profile Details" />
 
 </div>
 
@@ -86,7 +86,7 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <br/><br/>
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=MohamedAbdelmegeed&icon=5&color=38BDF8)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=MohamedAbdelmegeed&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
 
 <br/><br/>
 
