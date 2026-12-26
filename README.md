@@ -95,6 +95,10 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <br/><br/>
 
+[![WakaTime](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Fee13acb7-45b3-429b-99fb-74c045f4af89%2Fstats%2Flast_7_days&query=%24.data.human_readable_total&label=CODING%20TIME%20(7D)&color=0B1630&labelColor=050816&style=for-the-badge&logo=wakatime&logoColor=38BDF8)](https://wakatime.com/@ee13acb7-45b3-429b-99fb-74c045f4af89)
+
+<br/><br/>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:3B82F6,70:6366F1,100:050816&height=115&section=footer" alt="Footer Wave" />
 
 </div>
