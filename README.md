@@ -92,10 +92,6 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=MohamedAbdelmegeed&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
-
-<br/><br/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:3B82F6,70:6366F1,100:050816&height=115&section=footer" alt="Footer Wave" />
 
 </div>
