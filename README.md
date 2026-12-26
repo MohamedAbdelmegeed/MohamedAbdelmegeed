@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img alt="Mohamed Abdelmegeed — Junior Software Engineer" src="assets/hero-dark.svg" width="100%" />
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0F172A,65:1D4ED8,100:06B6D4&height=210&section=header&text=Mohamed%20Abdelmegeed&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=19" alt="Mohamed Abdelmegeed — Full Stack Developer" />
 
 <br/>
 
