@@ -59,25 +59,6 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedAbdelmegeed&theme=tokyonight" alt="Mohamed's GitHub Stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohamedAbdelmegeed&theme=tokyonight" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=MohamedAbdelmegeed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohamedAbdelmegeed&theme=tokyonight" alt="Profile Details" />
-
-</div>
-
----
-
 ## ✍️ Random Dev Quote
 
 <div align="center">
