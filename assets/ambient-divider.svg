@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" fill="none">
   <defs>
-    <!-- Smooth Mercedes/BMW-style flowing ambient LED gradient -->
+    <!-- Sleek dark-navy ambient LED flow -->
     <linearGradient id="ambientFlow" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0">
-        <animate attributeName="stop-color" values="#06B6D4;#3B82F6;#8B5CF6;#06B6D4" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#050816" stop-opacity="0">
+        <animate attributeName="stop-color" values="#050816;#0F172A;#172554;#050816" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="22%" stop-color="#22D3EE">
-        <animate attributeName="stop-color" values="#22D3EE;#60A5FA;#A78BFA;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      <stop offset="22%" stop-color="#0F172A">
+        <animate attributeName="stop-color" values="#0F172A;#1E3A8A;#172554;#0F172A" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#6366F1">
-        <animate attributeName="stop-color" values="#6366F1;#A855F7;#22D3EE;#6366F1" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#1E3A8A">
+        <animate attributeName="stop-color" values="#1E3A8A;#1D4ED8;#0F172A;#1E3A8A" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="78%" stop-color="#A855F7">
-        <animate attributeName="stop-color" values="#A855F7;#22D3EE;#3B82F6;#A855F7" dur="8s" repeatCount="indefinite"/>
+      <stop offset="78%" stop-color="#172554">
+        <animate attributeName="stop-color" values="#172554;#0F172A;#1E3A8A;#172554" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0">
-        <animate attributeName="stop-color" values="#6366F1;#06B6D4;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0">
+        <animate attributeName="stop-color" values="#050816;#172554;#0F172A;#050816" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
 
@@ -28,11 +28,11 @@
     </filter>
   </defs>
 
-  <!-- Soft diffused cabin glow -->
-  <rect x="30" y="10" width="820" height="8" rx="4" fill="url(#ambientFlow)" opacity="0.48" filter="url(#ledGlow)">
-    <animate attributeName="opacity" values="0.32;0.68;0.32" dur="4.5s" repeatCount="indefinite"/>
+  <!-- Soft diffused dark-navy glow -->
+  <rect x="30" y="10" width="820" height="8" rx="4" fill="url(#ambientFlow)" opacity="0.55" filter="url(#ledGlow)">
+    <animate attributeName="opacity" values="0.35;0.75;0.35" dur="4.5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Crisp LED fiber-optic core strip -->
+  <!-- Crisp dark-navy fiber-optic core strip -->
   <rect x="20" y="13" width="840" height="2" rx="1" fill="url(#ambientFlow)"/>
 </svg>
