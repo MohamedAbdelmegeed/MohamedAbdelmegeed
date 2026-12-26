@@ -1,37 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" fill="none">
   <defs>
-    <linearGradient id="rule-dark" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="880" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0B1633"/>
+      <stop offset="100%" stop-color="#111B42"/>
     </linearGradient>
-    <radialGradient id="ambient-dark" cx="50%" cy="0%" r="70%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.08"/>
+
+    <radialGradient id="orb1-dark" cx="20%" cy="25%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2-dark" cx="82%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.40"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb3-dark" cx="52%" cy="98%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
+
+    <linearGradient id="nameGrad-dark" x1="160" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#BAE6FD"/>
+      <stop offset="78%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <linearGradient id="edge-dark" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.15"/>
+      <stop offset="28%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="80%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="beam-dark" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+
+    <filter id="glow-dark" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="clip-dark">
+      <rect width="880" height="250" rx="20"/>
+    </clipPath>
+
     <style>
-      .dot { animation: breathe 2.8s ease-in-out infinite; }
-      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .scan { animation: scan 4.8s ease-in-out infinite; }
+      @keyframes scan {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(1140px); }
+      }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.45; }
+      }
     </style>
   </defs>
 
-  <rect width="840" height="216" fill="url(#ambient-dark)"/>
-  <rect x="0" y="0" width="840" height="1" fill="url(#rule-dark)"/>
+  <g clip-path="url(#clip-dark)">
+    <!-- Deep cosmic gradient base -->
+    <rect width="880" height="250" fill="url(#bg-dark)"/>
+    <!-- Subtle luminous grid -->
+    <rect width="880" height="250" fill="url(#grid-dark)"/>
+    <!-- Aurora light fields -->
+    <rect width="880" height="250" fill="url(#orb1-dark)" class="float"/>
+    <rect width="880" height="250" fill="url(#orb2-dark)"/>
+    <rect width="880" height="250" fill="url(#orb3-dark)"/>
 
-  <!-- Eyebrow -->
-  <text x="420" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace" font-size="11" font-weight="500" letter-spacing="2.8" fill="#71717A">JUNIOR SOFTWARE ENGINEER  ·  CAIRO, EGYPT</text>
+    <!-- Top glowing border + scanning light beam -->
+    <rect x="0" y="0" width="880" height="3" fill="url(#edge-dark)"/>
+    <rect x="0" y="0" width="260" height="4" fill="url(#beam-dark)" class="scan" filter="url(#glow-dark)"/>
 
-  <!-- Wordmark -->
-  <text x="420" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#F4F4F5">Mohamed Abdelmegeed</text>
+    <!-- Subtle starfield specks -->
+    <circle cx="96" cy="58" r="1.4" fill="#BAE6FD" opacity="0.7"/>
+    <circle cx="152" cy="188" r="1.1" fill="#A5B4FC" opacity="0.6"/>
+    <circle cx="728" cy="64" r="1.5" fill="#7DD3FC" opacity="0.75"/>
+    <circle cx="792" cy="176" r="1.2" fill="#C4B5FD" opacity="0.65"/>
+    <circle cx="662" cy="196" r="1" fill="#38BDF8" opacity="0.5"/>
+    <circle cx="224" cy="48" r="1" fill="#818CF8" opacity="0.55"/>
 
-  <!-- Subtitle -->
-  <text x="420" y="142" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A1A1AA">Full Stack Developer Intern at Future_code  ·  CS Student at Helwan National University</text>
+    <!-- Futuristic decorative corner brackets -->
+    <path d="M 28 46 L 28 28 L 46 28" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.55"/>
+    <path d="M 852 46 L 852 28 L 834 28" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.55"/>
+    <path d="M 28 204 L 28 222 L 46 222" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.45"/>
+    <path d="M 852 204 L 852 222 L 834 222" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.45"/>
 
-  <!-- Quiet availability line -->
-  <g transform="translate(332, 168)">
-    <circle cx="0" cy="4" r="3.5" fill="#34D399" class="dot"/>
-    <text x="12" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#71717A">Open to opportunities &amp; collaborations</text>
+    <!-- Horizon glow curve -->
+    <path d="M 100 250 Q 440 198 780 250" stroke="url(#edge-dark)" stroke-width="1.2" fill="none" opacity="0.55"/>
+
+    <!-- Status badge -->
+    <g transform="translate(332, 34)">
+      <rect width="216" height="28" rx="14" fill="#0C1E38" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4.2" fill="#34D399" class="pulse"/>
+      <text x="30" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E0F2FE" letter-spacing="0.4">OPEN TO OPPORTUNITIES</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="440" y="122" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad-dark)">Mohamed Abdelmegeed</text>
+
+    <!-- Subtitle -->
+    <text x="440" y="158" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#CBD5E1">Junior Software Engineer  ·  Building the Future of the Web</text>
+
+    <!-- Sleek glass pills -->
+    <g transform="translate(158, 182)">
+      <rect x="0" y="0" width="276" height="32" rx="10" fill="#0E1F3F" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="138" y="20" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#7DD3FC">Full Stack Intern @ Future_code</text>
+
+      <rect x="288" y="0" width="276" height="32" rx="10" fill="#131B42" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="426" y="20" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#C4B5FD">CS @ Helwan National University</text>
+    </g>
+
+    <!-- Bottom accent line -->
+    <rect x="0" y="248" width="880" height="2" fill="url(#edge-dark)" opacity="0.65"/>
   </g>
-
-  <line x1="60" y1="215" x2="780" y2="215" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="878.5" height="248.5" rx="19.25" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
 </svg>
