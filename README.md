@@ -62,19 +62,22 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 <br/>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![C](https://img.shields.io/badge/C-0B1630?style=flat-square&logo=c&logoColor=38BDF8)
+![C++](https://img.shields.io/badge/C++-0B1630?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0B1630?style=flat-square&logo=python&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-0B1630?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1630?style=flat-square&logo=javascript&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1630?style=flat-square&logo=typescript&logoColor=38BDF8)
+![PHP](https://img.shields.io/badge/PHP-0B1630?style=flat-square&logo=php&logoColor=38BDF8)
+
+<br/>
+
+![Laravel](https://img.shields.io/badge/Laravel-0F1D3A?style=flat-square&logo=laravel&logoColor=7DD3FC)
+![HTML5](https://img.shields.io/badge/HTML5-0F1D3A?style=flat-square&logo=html5&logoColor=7DD3FC)
+![CSS3](https://img.shields.io/badge/CSS3-0F1D3A?style=flat-square&logo=css3&logoColor=7DD3FC)
+![React](https://img.shields.io/badge/React-0F1D3A?style=flat-square&logo=react&logoColor=7DD3FC)
+![Next.js](https://img.shields.io/badge/Next.js-0F1D3A?style=flat-square&logo=nextdotjs&logoColor=7DD3FC)
+![SQL Server](https://img.shields.io/badge/SQL_Server-0F1D3A?style=flat-square&logo=microsoftsqlserver&logoColor=7DD3FC)
 
 </div>
 
