@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="282" viewBox="0 0 880 282" fill="none">
+  <rect width="880" height="282" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="26" y="32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#64748B">EXPERIENCE &amp; EDUCATION</text>
+  <line x1="238" y1="27" x2="854" y2="27" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <line x1="42" y1="80" x2="42" y2="128" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="42" cy="74" r="11" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <circle cx="42" cy="74" r="4.5" fill="#0284C7"/>
+  <g transform="translate(72, 52)">
+    <rect width="782" height="58" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="18" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Founder &amp; Lead Developer</text>
+    <text x="18" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Leading full-stack web solutions, architecture decisions, and end-to-end product delivery.</text>
+    <rect x="656" y="13" width="108" height="22" rx="11" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="710" y="28" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#0284C7">PRESENT</text>
+    <text x="642" y="25" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0284C7">Apex Stack Development (ASD)</text>
+  </g>
+  <line x1="42" y1="154" x2="42" y2="202" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="42" cy="148" r="11" fill="#E0F2FE" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="42" cy="148" r="4.5" fill="#2563EB"/>
+  <g transform="translate(72, 126)">
+    <rect width="782" height="58" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="18" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Full Stack Developer Intern</text>
+    <text x="18" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Building production-ready web interfaces, backend integrations, and collaborative features.</text>
+    <rect x="656" y="13" width="108" height="22" rx="11" fill="#E0F2FE" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="710" y="28" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#2563EB">INTERNSHIP</text>
+    <text x="642" y="25" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2563EB">Future_code</text>
+  </g>
+  
+  <circle cx="42" cy="222" r="11" fill="#E0F2FE" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="42" cy="222" r="4.5" fill="#4F46E5"/>
+  <g transform="translate(72, 200)">
+    <rect width="782" height="58" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="18" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">B.Sc. in Computer Science</text>
+    <text x="18" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Focusing on software engineering, data structures, algorithms, and database systems.</text>
+    <rect x="656" y="13" width="108" height="22" rx="11" fill="#E0F2FE" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="710" y="28" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#4F46E5">EDUCATION</text>
+    <text x="642" y="25" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4F46E5">Helwan National University</text>
+  </g>
+</svg>

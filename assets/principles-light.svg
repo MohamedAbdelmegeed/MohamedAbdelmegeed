@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" fill="none">
+  <rect width="880" height="156" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="26" y="29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#64748B">ENGINEERING MINDSET</text>
+  <line x1="210" y1="24" x2="854" y2="24" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <g transform="translate(24, 46)">
+    <rect width="264" height="86" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="16" y="18" width="4" height="50" rx="2" fill="#0284C7"/>
+    <text x="32" y="32" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#0284C7">CLEAN CODE</text>
+    <text x="32" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Readable, maintainable code</text>
+    <text x="32" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">that scales cleanly with teams.</text>
+  </g>
+  <g transform="translate(308, 46)">
+    <rect width="264" height="86" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="16" y="18" width="4" height="50" rx="2" fill="#2563EB"/>
+    <text x="32" y="32" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#2563EB">SYSTEM THINKING</text>
+    <text x="32" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Architectures built with speed,</text>
+    <text x="32" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">clarity, and reliability in mind.</text>
+  </g>
+  <g transform="translate(592, 46)">
+    <rect width="264" height="86" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="16" y="18" width="4" height="50" rx="2" fill="#4F46E5"/>
+    <text x="32" y="32" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#4F46E5">SHIP &amp; ITERATE</text>
+    <text x="32" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Turning ideas into live products</text>
+    <text x="32" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">and continuously refining UX.</text>
+  </g>
+</svg>
