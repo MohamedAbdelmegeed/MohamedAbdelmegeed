@@ -16,7 +16,11 @@
 
 </div>
 
----
+<br/>
+
+<img width="100%" src="assets/ambient-divider.svg" alt="" />
+
+<br/>
 
 ## 👨‍💻 About Me
 
@@ -44,7 +48,11 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 </div>
 
----
+<br/>
+
+<img width="100%" src="assets/ambient-divider.svg" alt="" />
+
+<br/>
 
 ## 🛠️ Tech Stack & Tools
 
@@ -70,7 +78,11 @@ I'm a **Junior Software Engineer** and **Full Stack Developer Intern at Future_c
 
 </div>
 
----
+<br/>
+
+<img width="100%" src="assets/ambient-divider.svg" alt="" />
+
+<br/>
 
 ## ✍️ Random Dev Quote
 
